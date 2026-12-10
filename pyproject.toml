@@ -1,0 +1,30 @@
+[project]
+name = "verifactu-check"
+version = "0.1.0"
+description = "Comprueba que los registros VERI*FACTU de un programa de facturación tienen la huella bien calculada y la cadena sin roturas."
+readme = "README.md"
+authors = [
+    { name = "jandortiz" }
+]
+requires-python = ">=3.12"
+dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff.lint]
+extend-select = [
+    "A001",
+    "A002",
+    "DTZ001",
+    "DTZ005"
+]
