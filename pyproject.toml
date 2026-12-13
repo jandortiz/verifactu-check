@@ -28,3 +28,8 @@ extend-select = [
     "DTZ001",
     "DTZ005"
 ]
+
+[tool.pytest]
+testpaths = [
+    "tests"
+]
