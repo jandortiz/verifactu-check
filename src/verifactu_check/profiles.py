@@ -6,6 +6,12 @@ located at: https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/E
 """
 
 from dataclasses import dataclass
+from enum import Enum
+
+
+class RecordType(Enum):
+    REGISTRATION = "registration"
+    CANCELLATION = "cancellation"
 
 
 @dataclass(frozen=True)
